@@ -1,0 +1,435 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.container {
+    width: 80%;
+    justify-content: center;
+}
+
+.nav {
+    background-color: #0e0e0efb;
+    justify-content: center;
+    align-items: center;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+
+.nav_logo {
+    width: 120px;
+    height: 21px;
+}
+
+.nav .container {
+    margin: 0 auto;
+}
+
+.nav_flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav_hr {
+    opacity: 0.1;
+}
+
+.nav_h3 {
+    color: white;
+}
+
+.nav_a {
+    text-decoration: none;
+    color: white;
+    font-size: 10px;
+}
+
+.nav_ul {
+    display: flex;
+    color: white;
+    gap: 20px;
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    leading-trim: NONE;
+    line-height: 25px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+}
+
+.nav_li {
+    list-style: none;
+    font-size: 10px;
+}
+
+/* CARD1  */
+
+.card {
+    display: flex;
+    margin: 0 auto;
+    align-items: center;
+    background-color: #0e0e0efb;
+}
+
+.card_h1 {
+    text-align: center;
+    align-items: center;
+    color: white;
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 44px;
+    letter-spacing: 1.43px;
+    text-transform: uppercase;
+    margin: 0 auto;
+    padding-top: 97px;
+    padding-bottom: 97px;
+}
+
+/* HERO  */
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+}
+
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero_d {
+    color: black;
+    width: 41%;
+}
+.img_d{
+    width: 41%;
+    height: 450px;
+    border-radius: 8px;
+    background-color: #F1F1F1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.img_d:hover{
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+.hero_img{
+    width: 70%;
+    height: 90%;
+}
+.img_d:hover .hero_img{
+    transform: translateY(-90px);
+    filter: drop-shadow(0px 55px 30px rgba(7, 6, 6, 0.486));
+    transform: rotateY(360deg);
+    transition: 2s;
+}
+.hero_a {
+    text-decoration: none;
+    color: white;
+}
+
+.hero_btn {
+    background-color: #D87D4A;
+    border: none;
+    margin-top: 20px;
+    margin-bottom: 100px;
+    padding: 10px 20px;
+}
+
+.hero_btn:hover {
+    transform: translate3d(10px, -15px, 50px);
+    filter: drop-shadow(0px 30px 35px rgba(211, 119, 58, 0.623));
+    border-radius: 5px;
+}
+
+.hero_btn:active {
+    background-color: #2422222f;
+}
+
+.hero_d_h3 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+    margin-top: 100px;
+    color: #D87D4A;
+    margin-bottom: 20px;
+}
+
+.hero_d_h1 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 44px;
+    letter-spacing: 1.43px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+}
+
+.hero_d_p {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    font-style: Medium;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 25px;
+    letter-spacing: 0px;
+    opacity: 0.5;
+}
+
+/* CARD1  */
+
+
+
+span {
+    color: #D87D4A;
+    font-weight: 500;
+    font-size: 20px;
+    text-align: center;
+}
+
+.card1 {
+    padding-top: 100px;
+    /* background-color: aquamarine; */
+}
+
+.card1 .container {
+    display: flex;
+    /* background-color: aqua; */
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: end;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.card1_d {
+    background-color: #f1f1f1a9;
+    width: 30%;
+    height: 50%;
+    padding-top: 120px;
+    border-radius: 8px;
+}
+
+.card1_h3 {
+    text-align: center;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 1.29px;
+    text-transform: uppercase;
+    margin-top: 35px;
+}
+
+.card1_h32 {
+    text-align: center;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 1.29px;
+    text-transform: uppercase;
+    margin-top: 48px;
+}
+
+.card1_h33 {
+    text-align: center;
+    font-family: "Manrope", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 1.29px;
+    text-transform: uppercase;
+    margin-top: 63px;
+}
+
+.card1_a {
+    text-decoration: none;
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #000000;
+    opacity: 0.5;
+    text-align: center;
+    display: block;
+    padding-bottom: 25px;
+}
+
+.card1_img {
+    margin-top: -165px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    filter: drop-shadow(0px 20px 25px rgba(0, 0, 0, 0.459));
+}
+
+.card1_d:hover {
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card1_d:hover .card1_img {
+    transform: translateY(-30px);
+    filter: drop-shadow(0px 55px 30px rgba(7, 6, 6, 0.486));
+}
+
+/* CARD5  */
+
+.card5 .container {
+    display: flex;
+    width: 80%;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 90px;
+    margin-bottom: 90px;
+}
+
+.card5_d1 {
+    width: 48%;
+}
+
+.card5_d2 {
+    width: 48%;
+    background-image: url(./card5_img.png);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 588px;
+    border-radius: 8px;
+}
+
+.card5_h2 {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 44px;
+    letter-spacing: 1.43px;
+    text-transform: uppercase;
+    width: 60%;
+    margin-bottom: 30px;
+}
+
+.card5_span {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    leading-trim: NONE;
+    line-height: 44px;
+    letter-spacing: 1.43px;
+    text-transform: uppercase;
+
+}
+
+.card5_p {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 25px;
+    letter-spacing: 0px;
+    color: #000000;
+    opacity: 0.5;
+    width: 80%;
+}
+.card5_d2:hover{
+    filter: drop-shadow(0px 55px 30px rgba(7, 6, 6, 0.486));
+}
+
+/* FOOTER  */
+
+footer {
+    background-color: #000000;
+    padding-top: 40px;
+}
+
+footer .container {
+    width: 80%;
+    margin: 0 auto;
+    /* background-color: #D87D4A; */
+}
+
+.footer_d {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    /* background-color: aqua; */
+    justify-content: space-between;
+}
+
+.footer_d2 {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+.footer_p {
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 25px;
+    letter-spacing: 0px;
+    opacity: 0.5;
+    color: white;
+    width: 90%;
+}
+
+.end {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    leading-trim: NONE;
+    line-height: 25px;
+    letter-spacing: 0px;
+    opacity: 0.5;
+    color: #FFFFFF;
+    padding-bottom: 50px;
+    margin-top: 30px;
+}
+.footer_d21{
+    width: 47%;
+    display: flex;
+    align-items: end;
+}
+.footer_d22{
+    display: flex;
+    justify-content: flex-end;
+    align-items: end;
+    width: 47%;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+.footer_icon{
+    width: 25px;
+    height: 25px;
+}
+.footer_d .nav_ul{
+    gap: 30px;
+}
